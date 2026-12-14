@@ -1,0 +1,10 @@
+TABLE_NAME	TABLE_ROWS
+mes_process	4
+mes_production_line	5
+mes_schedule_detail	20
+mes_schedule_result	1
+mes_schedule_strategy_param	4
+mes_schedule_task	1
+mes_shift	40
+mes_work_order	5
+mes_work_order_process	20
